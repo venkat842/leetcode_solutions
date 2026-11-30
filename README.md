@@ -132,6 +132,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3232-find-if-digit-game-can-be-won](https://github.com/venkat842/leetcode_solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3270-find-the-key-of-the-numbers](https://github.com/venkat842/leetcode_solutions/tree/master/3270-find-the-key-of-the-numbers) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/venkat842/leetcode_solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3280-convert-date-to-binary](https://github.com/venkat842/leetcode_solutions/tree/master/3280-convert-date-to-binary) |
 | [3945-digit-frequency-score](https://github.com/venkat842/leetcode_solutions/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
@@ -171,6 +172,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2942-find-words-containing-character](https://github.com/venkat842/leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3110-score-of-a-string) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/venkat842/leetcode_solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3280-convert-date-to-binary](https://github.com/venkat842/leetcode_solutions/tree/master/3280-convert-date-to-binary) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/venkat842/leetcode_solutions/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/venkat842/leetcode_solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
