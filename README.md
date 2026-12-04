@@ -39,6 +39,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [1873-calculate-special-bonus](https://github.com/venkat842/leetcode_solutions/tree/master/1873-calculate-special-bonus) |
 | [1890-the-latest-login-in-2020](https://github.com/venkat842/leetcode_solutions/tree/master/1890-the-latest-login-in-2020) |
 | [1907-count-salary-categories](https://github.com/venkat842/leetcode_solutions/tree/master/1907-count-salary-categories) |
+| [1965-employees-with-missing-information](https://github.com/venkat842/leetcode_solutions/tree/master/1965-employees-with-missing-information) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/venkat842/leetcode_solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Array
 |  |
