@@ -186,6 +186,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/venkat842/leetcode_solutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/venkat842/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
 ## Two Pointers
 |  |
@@ -204,6 +205,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2000-reverse-prefix-of-word](https://github.com/venkat842/leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/venkat842/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3794-reverse-string-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/venkat842/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
