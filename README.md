@@ -94,6 +94,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2215-find-the-difference-of-two-arrays](https://github.com/venkat842/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/venkat842/leetcode_solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2404-most-frequent-even-element](https://github.com/venkat842/leetcode_solutions/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/venkat842/leetcode_solutions/tree/master/2418-sort-the-people) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/venkat842/leetcode_solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2506-count-pairs-of-similar-strings](https://github.com/venkat842/leetcode_solutions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/venkat842/leetcode_solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -186,6 +187,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2185-counting-words-with-a-given-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/venkat842/leetcode_solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/venkat842/leetcode_solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2418-sort-the-people](https://github.com/venkat842/leetcode_solutions/tree/master/2418-sort-the-people) |
 | [2506-count-pairs-of-similar-strings](https://github.com/venkat842/leetcode_solutions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2942-find-words-containing-character](https://github.com/venkat842/leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3110-score-of-a-string) |
@@ -281,6 +283,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2215-find-the-difference-of-two-arrays](https://github.com/venkat842/leetcode_solutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/venkat842/leetcode_solutions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2404-most-frequent-even-element](https://github.com/venkat842/leetcode_solutions/tree/master/2404-most-frequent-even-element) |
+| [2418-sort-the-people](https://github.com/venkat842/leetcode_solutions/tree/master/2418-sort-the-people) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/venkat842/leetcode_solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2506-count-pairs-of-similar-strings](https://github.com/venkat842/leetcode_solutions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/venkat842/leetcode_solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -310,6 +313,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/venkat842/leetcode_solutions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/venkat842/leetcode_solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/venkat842/leetcode_solutions/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2418-sort-the-people](https://github.com/venkat842/leetcode_solutions/tree/master/2418-sort-the-people) |
 | [3731-find-missing-elements](https://github.com/venkat842/leetcode_solutions/tree/master/3731-find-missing-elements) |
 ## Counting
 |  |
