@@ -145,6 +145,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/venkat842/leetcode_solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3280-convert-date-to-binary](https://github.com/venkat842/leetcode_solutions/tree/master/3280-convert-date-to-binary) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/venkat842/leetcode_solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3783-mirror-distance-of-an-integer](https://github.com/venkat842/leetcode_solutions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3945-digit-frequency-score](https://github.com/venkat842/leetcode_solutions/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
