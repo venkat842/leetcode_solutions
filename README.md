@@ -12,6 +12,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/venkat842/leetcode_solutions/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0607-sales-person](https://github.com/venkat842/leetcode_solutions/tree/master/0607-sales-person) |
 | [0608-tree-node](https://github.com/venkat842/leetcode_solutions/tree/master/0608-tree-node) |
+| [0626-exchange-seats](https://github.com/venkat842/leetcode_solutions/tree/master/0626-exchange-seats) |
 | [1045-customers-who-bought-all-products](https://github.com/venkat842/leetcode_solutions/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/venkat842/leetcode_solutions/tree/master/1070-product-sales-analysis-iii) |
 | [1084-sales-analysis-iii](https://github.com/venkat842/leetcode_solutions/tree/master/1084-sales-analysis-iii) |
