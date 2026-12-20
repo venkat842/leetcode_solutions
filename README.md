@@ -142,6 +142,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [1979-find-greatest-common-divisor-of-array](https://github.com/venkat842/leetcode_solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/venkat842/leetcode_solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/venkat842/leetcode_solutions/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/venkat842/leetcode_solutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/venkat842/leetcode_solutions/tree/master/2413-smallest-even-multiple) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/venkat842/leetcode_solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2469-convert-the-temperature](https://github.com/venkat842/leetcode_solutions/tree/master/2469-convert-the-temperature) |
@@ -235,6 +236,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/venkat842/leetcode_solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2000-reverse-prefix-of-word](https://github.com/venkat842/leetcode_solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/venkat842/leetcode_solutions/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2396-strictly-palindromic-number](https://github.com/venkat842/leetcode_solutions/tree/master/2396-strictly-palindromic-number) |
 | [3794-reverse-string-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/venkat842/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -447,4 +449,8 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | ------- |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/venkat842/leetcode_solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/venkat842/leetcode_solutions/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
