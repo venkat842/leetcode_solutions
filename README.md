@@ -119,6 +119,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/venkat842/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
+| [3925-concatenate-array-with-reverse](https://github.com/venkat842/leetcode_solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -294,6 +295,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3498-reverse-degree-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
+| [3925-concatenate-array-with-reverse](https://github.com/venkat842/leetcode_solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
