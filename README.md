@@ -116,6 +116,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/venkat842/leetcode_solutions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/venkat842/leetcode_solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/venkat842/leetcode_solutions/tree/master/3668-restore-finishing-order) |
+| [3701-compute-alternating-sum](https://github.com/venkat842/leetcode_solutions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/venkat842/leetcode_solutions/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/venkat842/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -296,6 +297,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2161-partition-array-according-to-given-pivot](https://github.com/venkat842/leetcode_solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2169-count-operations-to-obtain-zero](https://github.com/venkat842/leetcode_solutions/tree/master/2169-count-operations-to-obtain-zero) |
 | [3498-reverse-degree-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3701-compute-alternating-sum](https://github.com/venkat842/leetcode_solutions/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/venkat842/leetcode_solutions/tree/master/3925-concatenate-array-with-reverse) |
