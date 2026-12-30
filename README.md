@@ -122,6 +122,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3701-compute-alternating-sum](https://github.com/venkat842/leetcode_solutions/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/venkat842/leetcode_solutions/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
+| [3895-count-digit-appearances](https://github.com/venkat842/leetcode_solutions/tree/master/3895-count-digit-appearances) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/venkat842/leetcode_solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/venkat842/leetcode_solutions/tree/master/3925-concatenate-array-with-reverse) |
@@ -177,6 +178,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/venkat842/leetcode_solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/venkat842/leetcode_solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3783-mirror-distance-of-an-integer](https://github.com/venkat842/leetcode_solutions/tree/master/3783-mirror-distance-of-an-integer) |
+| [3895-count-digit-appearances](https://github.com/venkat842/leetcode_solutions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/venkat842/leetcode_solutions/tree/master/3945-digit-frequency-score) |
 ## Binary Search
 |  |
