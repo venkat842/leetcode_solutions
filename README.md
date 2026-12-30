@@ -179,6 +179,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/venkat842/leetcode_solutions/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/venkat842/leetcode_solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3783-mirror-distance-of-an-integer](https://github.com/venkat842/leetcode_solutions/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/venkat842/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/venkat842/leetcode_solutions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/venkat842/leetcode_solutions/tree/master/3945-digit-frequency-score) |
 ## Binary Search
@@ -242,6 +243,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3794-reverse-string-prefix](https://github.com/venkat842/leetcode_solutions/tree/master/3794-reverse-string-prefix) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/venkat842/leetcode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/venkat842/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
 ## Two Pointers
 |  |
@@ -308,6 +310,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [3498-reverse-degree-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/venkat842/leetcode_solutions/tree/master/3701-compute-alternating-sum) |
 | [3838-weighted-word-mapping](https://github.com/venkat842/leetcode_solutions/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/venkat842/leetcode_solutions/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/venkat842/leetcode_solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/venkat842/leetcode_solutions/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
