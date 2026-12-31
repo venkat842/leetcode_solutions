@@ -109,6 +109,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/venkat842/leetcode_solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2506-count-pairs-of-similar-strings](https://github.com/venkat842/leetcode_solutions/tree/master/2506-count-pairs-of-similar-strings) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/venkat842/leetcode_solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2678-number-of-senior-citizens](https://github.com/venkat842/leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/venkat842/leetcode_solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2942-find-words-containing-character](https://github.com/venkat842/leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/venkat842/leetcode_solutions/tree/master/2956-find-common-elements-between-two-arrays) |
@@ -232,6 +233,7 @@ Welcome to my repository dedicated to tracking my LeetCode problem-solving journ
 | [2351-first-letter-to-appear-twice](https://github.com/venkat842/leetcode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/venkat842/leetcode_solutions/tree/master/2418-sort-the-people) |
 | [2506-count-pairs-of-similar-strings](https://github.com/venkat842/leetcode_solutions/tree/master/2506-count-pairs-of-similar-strings) |
+| [2678-number-of-senior-citizens](https://github.com/venkat842/leetcode_solutions/tree/master/2678-number-of-senior-citizens) |
 | [2942-find-words-containing-character](https://github.com/venkat842/leetcode_solutions/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/venkat842/leetcode_solutions/tree/master/3110-score-of-a-string) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/venkat842/leetcode_solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
